@@ -1,7 +1,7 @@
 import "/src/CSS/footer.css"
 
 
-function Footer() {
+function Termina() {
   return(
     <footer >
       
@@ -20,4 +20,4 @@ function Footer() {
     
   );
 }
-export default Footer;
+export default Termina;

@@ -1,9 +1,10 @@
 import Biografia from "./componentes/Biografia";
-import Footer from "./componentes/footer";
+
 import Header from "./componentes/Header";
 import Livro from "./componentes/livro";
 import MenuCompra from "./componentes/MenuCompra";
 import Opinioes from "./componentes/opinioes";
+import Termina from "./componentes/termina";
 
 
 
@@ -16,7 +17,7 @@ function App() {
     <Opinioes />
     <Biografia />
     <MenuCompra />
-    <Footer />
+    <Termina />
     
     
     
