@@ -1,0 +1,12 @@
+.fim{
+    width: 100%;
+        height: 6rem;
+            background-color: #242239;
+                margin-top: 14rem;
+                    color: #D6DDD7;
+                        font-size: 1.2rem;
+                            display: flex;
+                                justify-content: center;
+                                    align-items: center;
+
+}

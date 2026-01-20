@@ -1,0 +1,102 @@
+.center666{
+    display: flex;
+        justify-content: center;
+            gap: 7rem;
+                margin-top: 4rem;
+
+
+
+}
+
+.quadrado1{
+    border: solid 2px black;
+        width: 22rem;
+            height: 36.9rem;
+                border-radius: 0.7rem;
+                    background-color: #e9dcc5;
+
+
+}
+
+.test2{
+    display: flex;
+        justify-content: center;
+            align-items: center;
+            margin-top: 6rem;
+                font-size: 2.5rem;
+                    font-family: Arial, Helvetica, sans-serif;
+                        margin-bottom: 0rem;
+                            color: #56495c;
+                        
+                            
+                        
+
+}
+
+.hr39{
+   border-bottom: solid #3d3641 3px;
+        width: 36rem; 
+            
+
+    
+}
+
+.tex{
+    display: flex;
+        justify-content: center;
+            
+               
+
+
+}
+
+.center1234{
+
+    display: flex;
+        justify-content: center;
+            color: #8E6E15;
+          
+               
+}
+
+.legenda{
+    margin: 1.2rem;
+        font-size: 1.2rem;
+            
+
+
+}
+
+.card-button {
+    background-color: #886F3C;
+           height: 3rem;
+                border: none;
+                    border-radius: 4px;
+                        cursor: pointer;
+                            margin-top: 8px;
+                                font-size: 13px;
+                                    width: 92%;
+                                         border-radius: 0.7rem;
+                                            text-decoration: none; 
+                                            color: inherit;
+
+                                    
+
+
+}
+
+.center098{
+    display: flex;
+        justify-content: center;
+           
+
+
+}
+
+.rrr{
+    text-decoration: none; 
+        color: inherit;
+            color: #e9dcc5;
+
+
+}

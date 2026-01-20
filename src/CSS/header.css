@@ -1,0 +1,41 @@
+.header-style{
+    background-color: #242239;
+        padding: 15px;
+            display: flex;
+                justify-content: center;
+                    align-items: center;
+                        flex-direction: column;
+                            color: white;
+                                height: 10rem;
+                                
+
+
+
+}
+
+.nav-link {
+  color: white;
+    text-decoration: none;
+        font-size: 1.2rem;
+            margin-left: 1.3rem;
+
+            
+    
+}
+
+.titulo123{
+    color: white;
+    text-decoration: none;
+        font-size: 2.4rem;
+            margin-left: 1rem;
+    
+
+    
+}
+
+.nav-menu{
+    margin-top: 1rem;
+
+}
+
+
