@@ -35,7 +35,7 @@ function MenuCompra() {
             </div>
               <p className="legenda">Livro "A Origem das Espécies - Edição de Luxo Almofadada, com 416 páginas em português <b>R$56,75.</b> </p>
                 <div className="center098">
-                   <button className="card-button"><a href="https://a.co/d/0eRjdR3" className="rrr"><b>comprar</b></a></button>
+                   <button className="card-button"><a href="https://www.amazon.com.br/dp/8572329854?_encoding=UTF8&psc=1&ref=cm_sw_r_ffobk_cp_ud_dp_CM0WHKVJFKT55NMFB862_5&ref_=cm_sw_r_ffobk_cp_ud_dp_CM0WHKVJFKT55NMFB862_5&social_share=cm_sw_r_ffobk_cp_ud_dp_CM0WHKVJFKT55NMFB862_5&bestFormat=true" className="rrr"><b>comprar</b></a></button>
                 </div>
                   </div>
 
